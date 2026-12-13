@@ -1,13 +1,11 @@
 html, body{
-    width:99.9%;
-    height:99.9%;
+    min-height:100%;
+    margin:0;
     scroll-behavior:smooth;
 }
-
 body{
     background: linear-gradient(-30deg, #1c2c26, #07281b, #05161c, #06070f, #1a1d38);
     background-size:500% 500%;
-    inset: 10;
     background-position:center;
     animation: gradient 15s ease infinite;
 }
@@ -136,8 +134,9 @@ h1.mtext{
 /*Mobile Screen size*/
 @media only screen and (max-width: 730px) {
 body{
-    width:auto;
-    height:auto;
+    
+    height:100%;
+    width:100%;
     background:linear-gradient(-30deg, #07281b, #05161c, #06070f);
     background-repeat:initial;
     background-position:initial;
@@ -173,7 +172,7 @@ button.links{
   .projects{
     display:inline-block;
     height:auto;
-    width:auto;
+    width:;
     border-radius:0px;
     margin:auto;
     padding:auto;
