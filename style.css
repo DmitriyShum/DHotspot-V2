@@ -4,10 +4,10 @@ html, body{
     scroll-behavior:smooth;
 }
 body{
-    background: linear-gradient(-30deg, #1c2c26, #07281b, #05161c, #06070f, #1a1d38);
+    background: linear-gradient(-30deg, #1b3a2d, #0c1c1d, #0f1027, #222550);
     background-size:500% 500%;
     background-position:center;
-    animation: gradient 15s ease infinite;
+    animation: gradient 20s ease infinite;
 }
 @keyframes gradient {
     0% {
@@ -133,17 +133,27 @@ h1.mtext{
 }
 /*Mobile Screen size*/
 @media only screen and (max-width: 730px) {
+html, body{
+    min-height:100%;
+    margin:0;
+    scroll-behavior:smooth;
+}
 body{
-    background-color:#06070f;
     height:100%;
     width:100%;
-    background:linear-gradient(-30deg, #07281b, #05161c, #06070f);
+    background: linear-gradient(-30deg, #1b3a2d, #0c1c1d, #0f1027, #222550);
     background-repeat:initial;
     background-position:initial;
-    position:absolute;
     background-size:500% 500%;
   }
-
+body::before{
+    content:"";
+    position:fixed;
+    z-index: -1;
+    inset:0;
+    background:url("images/circuit-background.svg") center / cover no-repeat;
+    opacity:0.6;
+}
   .links{
     display:flex;
     justify-content: center;
@@ -172,7 +182,7 @@ button.links{
   .projects{
     display:inline-block;
     height:auto;
-    width:;
+    width:auto;
     border-radius:0px;
     margin:auto;
     padding:auto;
